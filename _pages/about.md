@@ -9,7 +9,7 @@ redirect_from:
 
 <meta name="google-site-verification" content="xDNWUvx6Q5EWK5YYSyKvK8DZTmvXhKsGX203Ll-BFFE">
 
-Hi, I'm a third-year PhD student at <a href="https://www.tum.de/en/" target="_blank">Technical University of Munich</a>, supervised by <a href="https://cvg.cit.tum.de/members/cremers" target="_blank">Prof. Daniel Cremers</a>. My research focuses on 3D computer vision. Most recently, I interned at Google XR as a Student Researcher.
+Hi, I'm a third-year PhD student at <a href="https://www.tum.de/en/" target="_blank">Technical University of Munich</a>, supervised by <a href="https://cvg.cit.tum.de/members/cremers" target="_blank">Prof. Daniel Cremers</a>. My research focuses on 3D computer vision. Most recently, I interned at Google XR as a Student Researcher, hosted by <a href="https://m-niemeyer.github.io/" target="_blank">Michael Niemeyer</a> and <a href="https://federicotombari.github.io/" target="_blank">Federico Tombari</a>.
 
 Previously, I received my Master's degree in Computer Science from <a href="https://ethz.ch/en.html" target="_blank">ETH Zurich</a>, where I worked on 3D Vision research projects with <a href="https://vision.ee.ethz.ch/people-details.OTAyMzM=.TGlzdC8zMjg3LC0xOTcxNDY1MTc4.html" target="_blank">Prof. Luc Van Gool</a> and <a href="https://people.inf.ethz.ch/marc.pollefeys/" target="_blank">Prof. Marc Pollefeys</a>. Before that, I obtained my Bachelor's degree in Computer Science from <a href="http://www.shanghaitech.edu.cn/eng/" target="_blank">ShanghaiTech University</a>, supervised by <a href="https://mpl.sist.shanghaitech.edu.cn/Director.html" target="_blank">Prof. Laurent Kneip</a>. During my undergraduate studies, I also spent a year at UC Berkeley as a visiting student.
 
